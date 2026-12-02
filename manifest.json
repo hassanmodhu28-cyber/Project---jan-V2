@@ -1,0 +1,15 @@
+{
+  "name": "IronLog — Gym Training Tracker",
+  "short_name": "IronLog",
+  "description": "Calendar views, set-by-set logging, streaks and stats for a 6-day push/pull split. Private, offline, no account needed.",
+  "start_url": "./",
+  "scope": "./",
+  "display": "standalone",
+  "orientation": "portrait-primary",
+  "background_color": "#07090d",
+  "theme_color": "#07090d",
+  "icons": [
+    { "src": "icon.svg", "sizes": "any", "type": "image/svg+xml", "purpose": "any" },
+    { "src": "icon.svg", "sizes": "any", "type": "image/svg+xml", "purpose": "maskable" }
+  ]
+}
